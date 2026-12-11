@@ -40,13 +40,13 @@ def test_load_barrier_table_extracted_mode(tmp_path):
     f13 = tmp_path / "MOESM13.csv"
     f16 = tmp_path / "MOESM16.csv"
     f13.write_text(
-        "label,value\n"
+        "label,value (pJ)\n"
         "skyrmion antiskyrmion merge hopfion barrier,2.24e-4\n"
         "hopfion collapse barrier,2.86e-4\n",
         encoding="utf-8",
     )
     f16.write_text(
-        "label,value\n"
+        "label,value (pJ)\n"
         "hopfion escape barrier,7.32e-4\n",
         encoding="utf-8",
     )

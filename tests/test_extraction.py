@@ -6,13 +6,13 @@ from nagdiff.hopfion_terms import REQUIRED_PROVENANCE_FIELDS, load_barrier_table
 
 def test_write_extraction_artifact(tmp_path):
     (tmp_path / "MOESM13.csv").write_text(
-        "label,value\n"
+        "label,value (pJ)\n"
         "skyrmion antiskyrmion merge hopfion barrier,2.24e-4\n"
         "hopfion collapse barrier,2.86e-4\n",
         encoding="utf-8",
     )
     (tmp_path / "MOESM16.csv").write_text(
-        "label,value\n"
+        "label,value (pJ)\n"
         "hopfion escape barrier,7.32e-4\n",
         encoding="utf-8",
     )
@@ -27,13 +27,13 @@ def test_write_extraction_artifact(tmp_path):
 
 def test_extracted_records_have_required_provenance(tmp_path):
     (tmp_path / "MOESM13.csv").write_text(
-        "label,value\n"
+        "label,value (pJ)\n"
         "skyrmion antiskyrmion merge hopfion barrier,2.24e-4\n"
         "hopfion collapse barrier,2.86e-4\n",
         encoding="utf-8",
     )
     (tmp_path / "MOESM16.csv").write_text(
-        "label,value\n"
+        "label,value (pJ)\n"
         "hopfion escape barrier,7.32e-4\n",
         encoding="utf-8",
     )
@@ -109,13 +109,13 @@ def test_extracts_from_named_moesm_directories_and_keeps_seeded_comparison(tmp_p
     moesm13.mkdir()
     moesm16.mkdir()
     (moesm13 / "barriers.csv").write_text(
-        "process,barrier\n"
+        "process,barrier (pJ)\n"
         "skyrmion antiskyrmion merge hopfion,1.11e-4\n"
         "hopfion collapse,2.22e-4\n",
         encoding="utf-8",
     )
     (moesm16 / "barriers.csv").write_text(
-        "process,barrier\nhopfion escape,3.33e-4\n",
+        "process,barrier (pJ)\nhopfion escape,3.33e-4\n",
         encoding="utf-8",
     )
 
@@ -138,7 +138,7 @@ def test_partial_extraction_does_not_replace_any_seeded_values(tmp_path):
     moesm13 = tmp_path / "MOESM13"
     moesm13.mkdir()
     (moesm13 / "barriers.csv").write_text(
-        "process,barrier\nhopfion collapse,9.99e-4\n",
+        "process,barrier (pJ)\nhopfion collapse,9.99e-4\n",
         encoding="utf-8",
     )
 

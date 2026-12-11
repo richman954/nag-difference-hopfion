@@ -30,7 +30,8 @@ STRICT_CSV_MAPPING = {
     "hopfion_escape": {"file": "MOESM16.csv", "row": 2, "column": 2},
 }
 
-NUM_RE = re.compile(r"[-+]?\d*\.?\d+(?:[eE][-+]?\d+)?")
+ENERGY_CELL = re.compile(r"([+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?)\s*(.*)")
+ENERGY_HEADER = re.compile(r"(?i:value|barrier|energy)(?:\s*(?:\(([^()]+)\)|\[([^\[\]]+)\]))?")
 
 
 @dataclass
@@ -70,10 +71,42 @@ def _sha256(path: Path) -> str:
     return h.hexdigest()
 
 
-def _normalize_to_pj(val: float) -> float:
-    if val > 1e-2:
-        return val * 1e-12
-    return val
+def _normalize_to_pj(value: float, unit: str) -> float:
+    if unit == "J":
+        value *= 1e12
+    elif unit != "pJ":
+        raise ValueError(f"Expected energy unit J or pJ, got {unit!r}")
+    if not math.isfinite(value):
+        raise ValueError("Energy is outside the finite pJ range")
+    return value
+
+
+def _read_energy(cell: str, header: str) -> tuple[float, str] | None:
+    """Read a whole numeric cell with its inline or column unit."""
+    match = ENERGY_CELL.fullmatch(cell.strip())
+    if not match:
+        return None
+
+    inline_unit = match[2].strip()
+    header = header.strip()
+    if not header:
+        if not inline_unit:
+            return None
+        column_unit = ""
+    elif header in ("J", "pJ"):
+        column_unit = header
+    else:
+        label = ENERGY_HEADER.fullmatch(header)
+        if not label:
+            return None
+        column_unit = (label[1] or label[2] or "").strip()
+
+    if inline_unit and column_unit and inline_unit != column_unit:
+        raise ValueError(f"Conflicting energy units in cell {cell!r} and header {header!r}")
+    unit = inline_unit or column_unit
+    if not unit:
+        raise ValueError(f"Missing energy unit for {cell!r} in column {header!r}")
+    return _normalize_to_pj(float(match[1]), unit), unit
 
 
 def _xlsx_rows(path: Path) -> Iterable[tuple[str, list[tuple[int, str]]]]:
@@ -90,7 +123,7 @@ def _xlsx_rows(path: Path) -> Iterable[tuple[str, list[tuple[int, str]]]]:
         workbook = ET.fromstring(book.read("xl/workbook.xml"))
         relationships = ET.fromstring(book.read("xl/_rels/workbook.xml.rels"))
         targets = {rel.attrib["Id"]: rel.attrib["Target"] for rel in relationships.findall(f"{pkg_ns}Relationship")}
-        for sheet in workbook.find(f"{ns}sheets") or []:
+        for sheet in workbook.findall(f"{ns}sheets/{ns}sheet"):
             sheet_name = sheet.attrib["name"]
             target = targets[sheet.attrib[f"{rel_ns}id"]].lstrip("/")
             member = target if target.startswith("xl/") else f"xl/{target}"
@@ -136,15 +169,16 @@ def _extract_strict_csv(raw_dir: Path) -> list[ExtractedBarrier]:
         file = raw_dir / spec["file"]
         if not file.exists():
             continue
-        rows = list(csv.reader(file.open("r", encoding="utf-8", newline="")))
+        with file.open("r", encoding="utf-8-sig", newline="") as fh:
+            rows = list(csv.reader(fh))
         r = spec["row"] - 1
         c = spec["column"] - 1
-        if r >= len(rows) or c >= len(rows[r]):
+        if r >= len(rows) or c >= len(rows[r]) or c >= len(rows[0]):
             continue
-        match = NUM_RE.search(rows[r][c])
-        if not match:
+        energy = _read_energy(rows[r][c], rows[0][c])
+        if energy is None:
             continue
-        val = _normalize_to_pj(float(match.group(0)))
+        val, source_unit = energy
         results.append(
             ExtractedBarrier(
                 state=state,
@@ -155,7 +189,7 @@ def _extract_strict_csv(raw_dir: Path) -> list[ExtractedBarrier]:
                 column=spec["column"],
                 unit="pJ",
                 extraction_method="strict_csv_mapping",
-                notes="Extracted via deterministic file/row/column mapping.",
+                notes=f"Extracted via deterministic file/row/column mapping; source unit {source_unit}.",
             )
         )
     return results
@@ -166,6 +200,9 @@ def _extract_keyword_tables(raw_dir: Path) -> list[ExtractedBarrier]:
     for file in _iter_moesm_files(raw_dir):
         source_group = "MOESM13" if "moesm13" in str(file).lower() else "MOESM16"
         for sheet_name, r_idx, row in _tabular_rows(file):
+            if r_idx == 1:
+                # A headerless table can still declare units in its data cells.
+                headers = {} if any(ENERGY_CELL.fullmatch(text.strip()) for _, text in row) else dict(row)
             for position, (c_idx, cell) in enumerate(row):
                 cell_text = (cell or "").strip().lower()
                 if not cell_text:
@@ -175,10 +212,10 @@ def _extract_keyword_tables(raw_dir: Path) -> list[ExtractedBarrier]:
                         continue
                     if all(keyword in cell_text for keyword in keywords):
                         for scan_c, candidate in row[position : position + 6]:
-                            match = NUM_RE.search(candidate)
-                            if not match:
+                            energy = _read_energy(candidate, headers.get(scan_c, ""))
+                            if energy is None:
                                 continue
-                            val = _normalize_to_pj(float(match.group(0)))
+                            val, source_unit = energy
                             results[state] = ExtractedBarrier(
                                 state=state,
                                 barrier_pj=val,
@@ -190,7 +227,7 @@ def _extract_keyword_tables(raw_dir: Path) -> list[ExtractedBarrier]:
                                 extraction_method=f"keyword_row_scan_{file.suffix.lower().lstrip('.')}",
                                 notes=(
                                     f"Extracted from raw {source_group} table by target keywords "
-                                    "and nearest numeric cell; numeric value normalized to pJ."
+                                    f"and energy cell; source unit {source_unit}."
                                 ),
                             )
                             break
