@@ -153,16 +153,27 @@ def write_extraction_artifact(raw_dir: str | Path, out_path: str | Path, mode: s
 def main() -> None:
     parser = argparse.ArgumentParser(description="Extract benchmark barriers from reviewed workbooks.")
     parser.add_argument("--raw", default="data/raw")
-    parser.add_argument("--out", default="data/processed/extracted_barriers.json")
+    parser.add_argument("--out", help="Output JSON path")
     parser.add_argument("--mode", default="auto", choices=["auto", "strict", "heuristic"])
-    parser.add_argument("--candidate-manifest", help="Check a proposed literal-cell mapping offline.")
+    review = parser.add_mutually_exclusive_group()
+    review.add_argument("--candidate-manifest", help="Check a proposed literal-cell mapping offline.")
+    review.add_argument("--legacy-candidates", action="store_true",
+                        help="Inspect explicitly labeled legacy CSV/XLSX tables as candidates only.")
     args = parser.parse_args()
-    if args.candidate_manifest:
-        if args.mode == "heuristic":
+    if args.out is None:
+        args.out = ("data/processed/legacy_candidates.json" if args.legacy_candidates
+                    else "data/processed/extracted_barriers.json")
+    if args.candidate_manifest or args.legacy_candidates:
+        if args.candidate_manifest and args.mode == "heuristic":
             parser.error("candidate review requires explicit mappings")
         try:
-            records = extract_workbooks(Path(args.raw), load_manifest(Path(args.candidate_manifest)))
-        except WorkbookError as exc:
+            if args.legacy_candidates:
+                from .legacy_barriers import read_legacy_candidates
+
+                records = read_legacy_candidates(Path(args.raw), args.mode)
+            else:
+                records = extract_workbooks(Path(args.raw), load_manifest(Path(args.candidate_manifest)))
+        except (ValueError, OSError) as exc:
             parser.exit(2, f"Candidate rejected: {exc}\n")
         payload = {"status": "candidate_only", "extracted_count": 0, "records": [],
                    "candidate_records": records}

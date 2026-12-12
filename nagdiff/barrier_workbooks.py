@@ -178,7 +178,7 @@ def _workbook_cells(data, required_sheets):
             title = sheet.attrib["name"]
             require(title.casefold() not in all_names, "Duplicate worksheet names")
             all_names.add(title.casefold())
-            if title not in required_sheets:
+            if required_sheets is not None and title not in required_sheets:
                 continue
             rel = rels[sheet.attrib[REL+"id"]]
             require(rel.get("Type", "").endswith("/worksheet") and rel.get("TargetMode", "Internal") == "Internal",
@@ -227,7 +227,8 @@ def _workbook_cells(data, required_sheets):
                     if any(top <= row <= bottom and left <= column <= right
                            for top, bottom, left, right in formula_ranges):
                         table[addr] = ("formula", "")
-        require(set(cells) == required_sheets, "Mapped worksheet missing")
+        if required_sheets is not None:
+            require(set(cells) == required_sheets, "Mapped worksheet missing")
     return cells
 
 
