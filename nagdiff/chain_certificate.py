@@ -57,7 +57,14 @@ def path_hits_subset(path: list[State], subset: set[State]) -> bool:
 
 
 def path_hits_subset_at_most_once(path: list[State], subset: set[State]) -> bool:
-    return sum(1 for state in path if state in subset) <= 1
+    """Count visits by path position, including a return to the same state."""
+    seen_hit = False
+    for state in path:
+        if state in subset:
+            if seen_hit:
+                return False
+            seen_hit = True
+    return True
 
 
 def all_paths_hit_antichain_at_most_once(

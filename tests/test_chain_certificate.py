@@ -1,3 +1,5 @@
+from itertools import combinations, product
+
 import pytest
 
 from nagdiff.chain_certificate import (
@@ -34,6 +36,23 @@ def test_non_antichain_can_repeat_hits():
     path = ["1", "2", "4", "8"]
     subset = {"2", "4", "8"}
     assert not path_hits_subset_at_most_once(path, subset)
+
+
+def test_singleton_antichain_revisited_in_a_generated_cycle():
+    kernel = {"a": {"b": 1.0}, "b": {"a": 1.0}}
+    target = {"a"}
+    assert all_paths_hit_antichain_at_most_once(generate_paths(kernel, "a", 1), target)
+    assert not all_paths_hit_antichain_at_most_once(generate_paths(kernel, "a", 2), target)
+
+
+def test_visit_certificate_agrees_with_occurrence_count():
+    states = ("a", "b", "c")
+    subsets = [set(s) for n in range(4) for s in combinations(states, n)]
+    for length in range(7):
+        for path in product(states, repeat=length):
+            for subset in subsets:
+                expected = sum(state in subset for state in path) <= 1
+                assert path_hits_subset_at_most_once(list(path), subset) == expected, (path, subset)
 
 
 def test_is_antichain_and_empty_singleton_cases():
