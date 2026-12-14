@@ -90,3 +90,11 @@ We now track progress using explicit checkpoints and a lightweight pipeline visu
 - Visual map: `docs/progress_visuals.md`
 
 At each checkpoint, run tests before proceeding.
+
+## Synthetic vortex-ring diagnostics
+
+A separate [vortex experiment](docs/vortex_persistence.md) tests whether local recovery can conceal a disturbance elsewhere on a ring. The replay separates early measurements from later loop classifications. Five paired settings met the history criteria, but none yielded clear opposing outcomes. Predictive value remains open. The synthetic results do not enter the FeGe scores.
+
+```sh
+python -m nagdiff.vortex_persistence
+```

@@ -28,3 +28,7 @@ Both original workbooks are present, with separate source receipts and identical
 ## Checkpoint 6 — Discrimination checks and prospective evaluation
 
 The scoring and grid-sampling controls replay on the publisher data. A two-stage evaluator freezes model predictions before receiving a cohort's route outcomes. An eligible external cohort and its independent enrollment record are still needed to measure predictive performance. Chain-certificate extensions and replacement of Lean starter `sorry` statements remain open. [Methods and results](docs/benchmark_validation.md)
+
+## Checkpoint 7 — Synthetic vortex persistence
+
+[Measurements, plots and replay](docs/vortex_persistence.md) cover six paired settings on two grids and a separate exploratory branch. Local cancellation occurred with both late outcomes. The matched comparisons do not establish a predictive advantage. Boundary sensitivity, a third grid and energy-matched drives remain open.
