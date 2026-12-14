@@ -98,3 +98,5 @@ A separate [vortex experiment](docs/vortex_persistence.md) tests whether local r
 ```sh
 python -m nagdiff.vortex_persistence
 ```
+
+The [whole-ring study](studies/vortex_ring/README.md) follows [seven intermediate experiments](studies/vortex_ring/history/README.md). It includes synthetic field code, measured distances, pre-cutoff forecasts, signed transport, outcome traces and an optional exact analysis replay. A distributed score improved slightly on a weakest-arc regression. A simple starting-angle rule already separated all five resolved test cases. Three additional cases remain unresolved.

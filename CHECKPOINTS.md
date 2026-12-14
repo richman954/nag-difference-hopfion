@@ -32,3 +32,7 @@ The scoring and grid-sampling controls replay on the publisher data. A two-stage
 ## Checkpoint 7 — Synthetic vortex persistence
 
 [Measurements, plots and replay](docs/vortex_persistence.md) cover six paired settings on two grids and a separate exploratory branch. Local cancellation occurred with both late outcomes. The matched comparisons do not establish a predictive advantage. Boundary sensitivity, a third grid and energy-matched drives remain open.
+
+## Checkpoint 8 — Spatial distribution of vortex weakness
+
+[Seven intervening studies](studies/vortex_ring/history/README.md) cover the spacing and boundary checks, phase ambiguity, moving current, timing and alignment. [The whole-ring experiment](studies/vortex_ring/README.md) adds eight new inclinations, conditional probability scores, topology traces and controlled phase trains. A temporary reduction in the targeted geometric deficit reversed by time 68 at both tested inclinations. The paired placements failed the strict whole-ring motion match. Replicate at finer spacing and seek opposite outcomes within independent initial fields at matched work and motion. These simulations are separate from the magnetic benchmark.
