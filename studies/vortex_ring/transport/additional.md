@@ -1,0 +1,4 @@
+# Secondary stress tests
+These checks are distinct from the 48-run primary protocol. After seeing the first primary sectors, choose eight additional independent cube inputs at angles 7, 68, 97, 158, 187, 248, 277 and 338. All are held out of fitting, selection and the 48-run scores. Use train-only CV to choose a compact subset from the original menu and compare predictions on these new inputs. Publish every case. Use fixed B, B plus lab or moving net, B plus inward or outward, gap and gap plus closing speed as references. The small panel can challenge a leading model but cannot settle generality.
+ 
+Separately, reconstruct current measurements from the previous 40 rectangular-box checkpoints. For the shared observables, apply models trained on that older panel to the 48 new primary runs and vice versa. The old panel inspired the study so this is descriptive. Check the number of angular samples by repeating cutoff measurements with 96 directions around the tube.

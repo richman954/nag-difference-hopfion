@@ -1,0 +1,15 @@
+method,n,true_join,false_join,missed,true_rebound
+frequency,48,0,0,18,30
+gap,48,18,2,0,28
+gap_closing,48,17,3,1,27
+geometry,48,16,3,2,27
+B,48,15,3,3,27
+lab35_net,48,15,2,3,28
+rel35_net,48,15,2,3,28
+rel35_in,48,16,4,2,26
+rel35_out,48,15,2,3,28
+rel35_both,48,15,2,3,28
+compact,48,14,3,4,27
+one,48,14,4,4,26
+two,48,15,2,3,28
+three,48,14,3,4,27

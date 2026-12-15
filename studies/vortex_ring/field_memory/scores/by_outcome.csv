@@ -1,0 +1,11 @@
+group,method,n,hits,MAE
+first_gap,Nearest,9,9,0.375
+first_gap,A,9,9,0.5625
+first_gap,B,9,9,0.5625
+first_gap,C,9,9,0.625
+first_gap,D,9,9,0.5625
+no_gap,Nearest,31,18,37.5416666667
+no_gap,A,31,18,37.7291666667
+no_gap,B,31,18,37.6666666667
+no_gap,C,31,18,37.8958333333
+no_gap,D,31,18,37.8125

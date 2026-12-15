@@ -40,3 +40,7 @@ The scoring and grid-sampling controls replay on the publisher data. A two-stage
 ## Checkpoint 9 — From split interventions to an early history test
 
 [Split work](studies/vortex_ring/split/README.md) and [dose controls](studies/vortex_ring/dose/README.md) separate transient relief from settlement. No fine-grid driven arm passed the whole-profile settling test. The [pre-intervention forecast](studies/vortex_ring/forecast/README.md) includes the matched transverse shifts. Keeping angle fixed did not preserve either outcome. In the [memory experiment](studies/vortex_ring/memory/README.md), the original weak arc and projected approach occupy opposite halves of the ring. The [local phase control](studies/vortex_ring/memory/mechanism.md) demonstrates how a partial measurement can miss an instantaneous rate. Test [held-out encounter sectors](studies/vortex_ring/memory/next.md) next. These synthetic calculations leave the magnetic benchmark unchanged.
+
+## Checkpoint 10 — Present measurements, history and controllability
+
+[Held-out predictions, transport and pulse tests](studies/vortex_ring/transport_and_memory.md) separate a first reconnection from the final number of loops. At the observation cutoff the sign of moving-frame net flow did not distinguish outcomes. In one delayed encounter, the effect of a recentered pulse changed while net flow was still inward. The next test compares fixed and recentered pulses in independent delayed encounters.

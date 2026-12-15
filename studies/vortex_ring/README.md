@@ -98,3 +98,7 @@ The raw directory contains measured centerlines and J histories, extracted curre
 | [History and hidden phase](memory/README.md) | Four geometries with two phase preparations each. The initially weak arc missed all eight late minima. A fixed location matched the six hits of the nearest arc. |
 
 Each directory has its own replay. These are related investigations with overlapping starting configurations. Counts should not be pooled. The [next experiment](memory/next.md) is designed to change the encounter site physically and test whether earlier deformation improves prediction beyond an expanded snapshot.
+
+## Relocated encounters and current measurements
+
+The [completed comparison](transport_and_memory.md) includes the [field and history study](field_memory/README.md), [transport study](transport/README.md) and their individual replays. Keep forecasts of natural reconnection separate from the effect of intervening.

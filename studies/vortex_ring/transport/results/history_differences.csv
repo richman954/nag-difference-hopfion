@@ -1,0 +1,5 @@
+model,reference,improvement,p025,p975,folds_won,parents_better,parents_worse
+ordered,instant,-0.0049022846,-0.0212072842,0.0109069049,2,11,8
+ordered,past_means,-0.0057165655,-0.0214813219,0.0071324245,2,9,9
+ordered,shuffled,0.0115296799,-0.0074595205,0.030388903,3,17,6
+past_means,instant,0.0008142809,-0.0091741129,0.0123236354,2,13,5
