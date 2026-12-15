@@ -44,3 +44,7 @@ The scoring and grid-sampling controls replay on the publisher data. A two-stage
 ## Checkpoint 10 — Present measurements, history and controllability
 
 [Held-out predictions, transport and pulse tests](studies/vortex_ring/transport_and_memory.md) separate a first reconnection from the final number of loops. At the observation cutoff the sign of moving-frame net flow did not distinguish outcomes. In one delayed encounter, the effect of a recentered pulse changed while net flow was still inward. The next test compares fixed and recentered pulses in independent delayed encounters.
+
+## Checkpoint 11 — Forecast the effect of intervention
+
+The [control study](studies/vortex_ring/control/README.md) preserved forecasts before pulse trials, with two development and four held-out backgrounds. At 80 all four shared pulses helped. At 112 both placements advanced the first join for all four primary test backgrounds. A finer-grid repeat changed five early delays into intact rebounds. Vary flight distance and the time of encounter independently before interpreting the apparent timing boundary.

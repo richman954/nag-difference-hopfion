@@ -104,3 +104,5 @@ The [whole-ring study](studies/vortex_ring/README.md) follows [seven intermediat
 The [vortex memory pilot](studies/vortex_ring/memory/README.md) separates the initially weak arc from the projected encounter. The closest arc at time 48 located six of eight later minima. A constant guess did equally well. [See the next experiment](studies/vortex_ring/memory/next.md) for how to separate location bias, hidden field information and early history.
 
 The [field and transport experiments](studies/vortex_ring/transport_and_memory.md) relocate the encounter, hold out new angles and compare the same radial current in two frames. Equal-energy pulses changed the time of first reconnection. The synthetic studies do not identify a universal recovery threshold.
+
+The [delayed-reconnection experiment](studies/vortex_ring/control/README.md) compares fixed and recentered interventions. The full model improved probability loss but missed every harmful primary test pulse. See the [interactive response map](studies/vortex_ring/control/atlas.html) for individual cases.

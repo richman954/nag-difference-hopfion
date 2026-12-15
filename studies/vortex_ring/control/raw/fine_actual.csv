@@ -1,0 +1,10 @@
+key,case,t,policy,natural,verdict,join,shift,effect,final_loops
+D23r_80s,D23r,80,shared,149.6,no_gap,,,help,1
+D23r_88f,D23r,88,fixed,149.6,no_gap,,,help,1
+D23r_88m,D23r,88,moving,149.6,no_gap,,,help,1
+D23r_96f,D23r,96,fixed,149.6,no_gap,,,help,1
+D23r_96m,D23r,96,moving,149.6,no_gap,,,help,1
+D23r_104f,D23r,104,fixed,149.6,first_gap,152.2,2.6,help,1
+D23r_104m,D23r,104,moving,149.6,first_gap,148.6,-1.0,neutral,1
+D23r_112f,D23r,112,fixed,149.6,first_gap,147.2,-2.4,harm,1
+D23r_112m,D23r,112,moving,149.6,unresolved,,,unresolved,1

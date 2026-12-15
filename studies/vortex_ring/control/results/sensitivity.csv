@@ -1,0 +1,10 @@
+stage,threshold,attempts,harm,neutral,help,unresolved,rebounds,delays,final_loop
+dev,1,18,4,1,12,1,10,2,18
+dev,2,18,2,3,12,1,10,2,18
+dev,4,18,1,6,10,1,10,0,18
+test,1,36,10,3,21,2,10,11,36
+test,2,36,9,6,19,2,10,9,36
+test,4,36,0,18,16,2,10,6,36
+fine,1,9,2,0,6,1,5,1,9
+fine,2,9,1,1,6,1,5,1,9
+fine,4,9,0,3,5,1,5,0,9
