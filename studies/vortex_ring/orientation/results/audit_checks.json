@@ -1,0 +1,91 @@
+{
+  "sd_logA": 0.13628117344382498,
+  "sd_residual": 0.01122499651870895,
+  "ratio": 12.140865542067843,
+  "variance_explained": 0.9932157678415003,
+  "equivalent_penalty_multiplier": 147.4006161105703,
+  "maximum_unbounded_prediction_discrepancies": {
+    "direct_penalty": 8.881784197001252e-14,
+    "residual_penalty": 4.263256414560601e-13,
+    "scale_as_penalty": 4.618527782440651e-14
+  },
+  "max_difference_from_saved_forecasts": 4.956746124662459e-11,
+  "excluded": {
+    "180": [
+      "N6m0f",
+      "N8p0f",
+      "N8m0f"
+    ],
+    "240": [
+      "N6m0f",
+      "N7p0f",
+      "N8p0f",
+      "N8m0f"
+    ]
+  },
+  "c": {
+    "scorable_joiners": 12,
+    "families": [
+      "N1",
+      "N2",
+      "N3",
+      "N6",
+      "N7",
+      "N8"
+    ],
+    "returned_by_100": 12,
+    "sustained_by_100": 6,
+    "lag_return": [
+      68.2,
+      95.2
+    ],
+    "lag_sustained": [
+      88.2,
+      115.2
+    ],
+    "from_join": [
+      119.4,
+      134.0
+    ],
+    "from_return": [
+      33.4,
+      52.4
+    ],
+    "from_sustained": [
+      13.4,
+      32.4
+    ]
+  },
+  "f": {
+    "scorable_joiners": 8,
+    "families": [
+      "N1",
+      "N2",
+      "N3",
+      "N6",
+      "N7"
+    ],
+    "returned_by_100": 8,
+    "sustained_by_100": 3,
+    "lag_return": [
+      63.4,
+      95.0
+    ],
+    "lag_sustained": [
+      83.4,
+      115.0
+    ],
+    "from_join": [
+      118.2,
+      133.6
+    ],
+    "from_return": [
+      34.0,
+      55.8
+    ],
+    "from_sustained": [
+      14.0,
+      35.8
+    ]
+  }
+}

@@ -108,3 +108,7 @@ See [When does a pulse stop helping?](control/README.md) for the controlled timi
 ## How long did the joined state last?
 
 The [clock experiment](clock_state/README.md) tested 80 interventions against 19 controls. The [following study](persistence/README.md) counted each connectivity interval and extended the observation window in six new matched pairs on two grids. Download the [interactive explorer](persistence/results/Persistence_explorer.html) to rotate measured curves and inspect the timing of individual returns.
+
+## Can a recovered ring retain a directional weakness?
+
+The [boundary study](boundary/README.md) tested how moving the reflecting walls affects returns. The [directional study](direction/Findings.md) compared the two gradient strengths. Their product and ratio leave the spatial direction undetermined. The [orientation study](orientation/README.md) measured that direction directly and tested whether a rotation could be maintained while matching the surrounding field.
