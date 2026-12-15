@@ -1,0 +1,9 @@
+field,reference,branch,transverse_shift,angle,projected_gap,motion_field,angle_rule,weak0,weak48,observed_97_100,shift_from_original,motion_hit,angle_hit,original_weak_hit,early_weak_hit,primary,strict,first_join,rebound_140,followup160,followup180,absolute,uniform,local90,local80,exploratory_start,exploratory_end,shared_peak,shared_absolute,shared_peak_share,shared_shift
+R3,R3,U,0,-63.6535155,5.748656735033992,226,180,226,86,177,0,0,1,0,0,unresolved,unresolved,,0.727559060252581,intact rebound,intact rebound,179,170,169,168,91,94,158,153,0.8907179932575351,0
+R3,R3,P,0,-63.6535155,5.748656735033992,226,180,226,86,176,0,0,1,0,0,unresolved,unresolved,,0.7216648165130488,intact rebound,intact rebound,178,171,169,167,91,94,157,153,0.90031340504058,0
+X3,R3,U,1.15,-63.6535155,3.6024027789690654,226,180,226,85,,,,,,,reconnection,reconnection,94.4,,,,,,,,91,94,227,228,0.9326092980940454,69
+X3,R3,P,1.15,-63.6535155,3.6024027789690654,226,180,226,85,,,,,,,reconnection,reconnection,94.4,,,,,,,,91,94,222,228,0.9289636294355897,65
+R5,R5,U,0,-60.2069941,4.832126423335099,226,223,225,86,222,0,1,1,1,0,reconnection,reconnection,118.6,,,,224,224,166,222,97,100,222,224,0.5206014238078241,0
+R5,R5,P,0,-60.2069941,4.832126423335099,226,223,225,86,222,0,1,1,1,0,reconnection,reconnection,118.4,,,,223,223,166,222,97,100,222,223,0.5203197626972808,0
+X5,R5,U,-1.8,-60.2069941,8.025815233786082,172,223,223,84,189,33,0,0,0,0,intact rebound,intact rebound,,1.662099333318661,,,194,194,180,165,97,100,189,194,0.5954520472256161,33
+X5,R5,P,-1.8,-60.2069941,8.025815233786082,172,223,223,84,188,34,0,0,0,0,intact rebound,intact rebound,,1.664826193988973,,,193,193,180,166,97,100,188,193,0.614962516328178,34

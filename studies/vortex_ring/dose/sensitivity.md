@@ -1,0 +1,2 @@
+# Spatial sensitivity planned while acquiring the new fields
+The raw label test could respond to mesh-scale variation. Check the same plateau criterion after averaging the relative log-J signal in each cyclic window of 30 labels. Use the earlier peak of that smoothed signal as its scale. Also inspect what a ring-average-only decision would have said. These are diagnostics only. Do not replace the original full-vector gate.

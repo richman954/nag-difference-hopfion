@@ -1,0 +1,5 @@
+arm,rule,resolved,correct,true_join,true_rebound,false_join,false_rebound
+U,projected_join,7,7,4,3,0,0
+U,angle_join,7,7,4,3,0,0
+P,projected_join,7,7,4,3,0,0
+P,angle_join,7,7,4,3,0,0
