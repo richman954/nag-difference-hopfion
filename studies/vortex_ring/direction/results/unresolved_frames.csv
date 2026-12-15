@@ -1,0 +1,8 @@
+case,previous,following,t,nloops,cycles,nopen,wopen,bad,ambiguous,agree,edges,gap,wall,length,open_length
+N6m0f,separate,joined,119.0,0,0,0,1,1,1,0,0,,,,0
+N7p0f,separate,separate,198.6,2,2,1,1,0,0,1,88,,,,121.56528909132234
+N8p0f,separate,unknown,116.3,0,0,0,1,1,1,0,0,,,,0
+N8p0f,unknown,joined,116.4,0,0,0,1,1,1,0,0,,,,0
+N8p0f,joined,separate,187.6,0,0,0,1,1,1,0,0,,,,0
+N8m0f,separate,unknown,116.2,0,0,0,1,1,1,0,0,,,,0
+N8m0f,unknown,joined,116.3,0,0,0,1,1,1,0,0,,,,0

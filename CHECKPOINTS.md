@@ -56,3 +56,7 @@ The [clock comparison](studies/vortex_ring/clock_state/README.md) and [interval 
 ## Checkpoint 13 — Distinguish a late return from a boundary event
 
 [Shared-state restarts](studies/vortex_ring/boundary/README.md) preserved the first join and shifted the observed return much less than a fixed-location round-trip estimate. In V2a, extending the upper face kept a loop separate through 300 on both grids, while the original domain produced multiple open lines. The extension also changed exterior energy. [Resolution and time-step checks](studies/vortex_ring/boundary/results/p2.csv) show that duration remains sensitive to grid spacing.
+
+## Checkpoint 14 — Test directional weakening before a join
+
+[Forecasts and outcomes](studies/vortex_ring/direction/Findings.md) cover 28 paths on seven matched backgrounds. Every scorable join was still ongoing at 180. At 240, 12 primary and eight finer joiners met the sustained return criterion. Four finer paths had unresolved measurements. There were no verified repeats among the scorable joiners. Total-time gains from adding the singular-value ratio were sensitive to the comparison set. Next, require a reproducible rebound of the gradient product near the encounter while the smaller singular value remains depressed in only one arm.
