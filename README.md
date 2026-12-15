@@ -108,3 +108,5 @@ The [field and transport experiments](studies/vortex_ring/transport_and_memory.m
 The [delayed-reconnection experiment](studies/vortex_ring/control/README.md) compares fixed and recentered interventions. The full model improved probability loss but missed every harmful primary test pulse. See the [interactive response map](studies/vortex_ring/control/atlas.html) for individual cases.
 
 The [clock experiment](studies/vortex_ring/clock_state/README.md) and [connectivity follow-up](studies/vortex_ring/persistence/README.md) distinguish a first join from total time joined and later loop return. All four newly joined paths remained joined at time 180 and separated again by 220 on both grids. They represent two backgrounds.
+
+The [boundary study](studies/vortex_ring/boundary/README.md) follows two returning loops. Moving the forward wall after time 104 shifted seven resolved returns by 1.4–3.6 time units. Moving the upper wall after time 220 changed the final connectivity of V2a on both grids. [Explore the timelines](studies/vortex_ring/boundary/results/Boundary_explorer.html).

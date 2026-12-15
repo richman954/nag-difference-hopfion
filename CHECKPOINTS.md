@@ -52,3 +52,7 @@ The [control study](studies/vortex_ring/control/README.md) preserved forecasts b
 ## Checkpoint 12 — Separate first join, residence and return
 
 The [clock comparison](studies/vortex_ring/clock_state/README.md) and [interval audit](studies/vortex_ring/persistence/README.md) show that a short first join can precede a longer second join. All six new preparation pairs passed the ten tolerances on both meshes. Four primary paths from two backgrounds showed a late loop return. Both grids have the same reflecting walls, so a boundary sensitivity test remains necessary.
+
+## Checkpoint 13 — Distinguish a late return from a boundary event
+
+[Shared-state restarts](studies/vortex_ring/boundary/README.md) preserved the first join and shifted the observed return much less than a fixed-location round-trip estimate. In V2a, extending the upper face kept a loop separate through 300 on both grids, while the original domain produced multiple open lines. The extension also changed exterior energy. [Resolution and time-step checks](studies/vortex_ring/boundary/results/p2.csv) show that duration remains sensitive to grid spacing.
