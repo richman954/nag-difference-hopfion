@@ -1,0 +1,10 @@
+rule,eligible,hits,median_error,both_hits,eligible_pairs
+initial,8,0,113.0,0,4
+weak,8,0,109.0,0,4
+near,8,6,6.0,3,4
+projected,8,6,7.0,3,4
+drawdown,8,0,113.5,0,4
+variation,8,0,115.0,0,4
+net,8,0,92.0,0,4
+combined,8,6,7.0,3,4
+instant,8,6,7.0,3,4

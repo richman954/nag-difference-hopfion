@@ -90,3 +90,27 @@ We now track progress using explicit checkpoints and a lightweight pipeline visu
 - Visual map: `docs/progress_visuals.md`
 
 At each checkpoint, run tests before proceeding.
+
+## Synthetic vortex-ring diagnostics
+
+A separate [vortex experiment](docs/vortex_persistence.md) tests whether local recovery can conceal a disturbance elsewhere on a ring. The replay separates early measurements from later loop classifications. Five paired settings met the history criteria, but none yielded clear opposing outcomes. Predictive value remains open. The synthetic results do not enter the FeGe scores.
+
+```sh
+python -m nagdiff.vortex_persistence
+```
+
+The [whole-ring study](studies/vortex_ring/README.md) follows [seven intermediate experiments](studies/vortex_ring/history/README.md). It includes synthetic field code, measured distances, pre-cutoff forecasts, signed transport, outcome traces and an optional exact analysis replay. A distributed score improved slightly on a weakest-arc regression. A simple starting-angle rule already separated all five resolved test cases. Three additional cases remain unresolved.
+
+The [vortex memory pilot](studies/vortex_ring/memory/README.md) separates the initially weak arc from the projected encounter. The closest arc at time 48 located six of eight later minima. A constant guess did equally well. [See the next experiment](studies/vortex_ring/memory/next.md) for how to separate location bias, hidden field information and early history.
+
+The [field and transport experiments](studies/vortex_ring/transport_and_memory.md) relocate the encounter, hold out new angles and compare the same radial current in two frames. Equal-energy pulses changed the time of first reconnection. The synthetic studies do not identify a universal recovery threshold.
+
+The [delayed-reconnection experiment](studies/vortex_ring/control/README.md) compares fixed and recentered interventions. The full model improved probability loss but missed every harmful primary test pulse. See the [interactive response map](studies/vortex_ring/control/atlas.html) for individual cases.
+
+The [clock experiment](studies/vortex_ring/clock_state/README.md) and [connectivity follow-up](studies/vortex_ring/persistence/README.md) distinguish a first join from total time joined and later loop return. All four newly joined paths remained joined at time 180 and separated again by 220 on both grids. They represent two backgrounds.
+
+The [boundary study](studies/vortex_ring/boundary/README.md) follows two returning loops. Moving the forward wall after time 104 shifted seven resolved returns by 1.4–3.6 time units. Moving the upper wall after time 220 changed the final connectivity of V2a on both grids. [Explore the timelines](studies/vortex_ring/boundary/results/Boundary_explorer.html).
+
+The [directional weakening study](studies/vortex_ring/direction/Findings.md) compares the gradient product and singular-value ratio on seven matched backgrounds. The small gain in forecasting time joined reversed when all four paths per background had to be readable. All scorable joiners met the sustained return criterion by 240. [Replay the study](studies/vortex_ring/direction/README.md) or download the [interactive explorer](studies/vortex_ring/direction/results/Direction_explorer.html).
+
+The [orientation experiment](studies/vortex_ring/orientation/README.md) measured the weak spatial axis directly. A 90° rotation preserved the gradient strengths at one point, but the surrounding fields differed and the contrast faded. No comparison qualified for a test of resistance to a later disturbance. [See the measured contrasts](studies/vortex_ring/orientation/results/contrasts.csv).

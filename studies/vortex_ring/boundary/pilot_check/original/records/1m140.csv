@@ -1,0 +1,2 @@
+case,horizon,peak,location,energy0,energy_end,verdict,first_join,rebound,min_gap,min_wall
+1m,140,191,eligible,1767.0261531489,1767.0279895194,no_gap,,1.7403823242375749,6.894081131089348,7.254065640407802

@@ -1,0 +1,5 @@
+code,angle,arm,forecast,observed,weak,initial,location_status,geometry_through,diagnostic,verdict,event,rebound,projected_join,angle_join,closest_label,contact_lead,label_gap,forecast_contact,peak_contact,weak_contact,total_loss,peak_share,forecast_hit,forecast_error
+X3U,-63.6535155,U,226,,85,226,unavailable,94,"t=95 ValueError: Expected one loop and one line at 95, got 0 loops, 1 lines and bad=0.",first_gap,94.4,,1,0,0,0.4000000000000057,0.8217267817832,1,,0,,,,
+X3P,-63.6535155,P,226,,85,226,unavailable,94,"t=95 ValueError: Expected one loop and one line at 95, got 0 loops, 1 lines and bad=0.",first_gap,94.4,,1,0,0,0.4000000000000057,0.8368408075129832,1,,0,,,,
+X5U,-60.2069941,U,172,189,84,223,scored,100,,no_gap,,1.662099333318661,0,1,,,,,,,0.03492664576989213,0.5954520472256161,0,17
+X5P,-60.2069941,P,172,188,84,223,scored,100,,no_gap,,1.664826193988973,0,1,,,,,,,0.03410912376692702,0.614962516328178,0,16

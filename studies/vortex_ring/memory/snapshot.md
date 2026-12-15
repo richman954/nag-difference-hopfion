@@ -1,0 +1,5 @@
+# Additional snapshot comparator
+
+Added after seeing the early measurements, during the first continuation and before viewing the connectivity or location outcomes. Keep it separate from the eight locked rules. Estimate translation by least squares from the two real gradient constraints at all ring samples using the instantaneous seven-point semidiscrete Gross–Pitaevskii generator at 48. Use the same 50-unit projection, nominal axis and threshold 6. If the projection is far, use highest current mean log J instead of highest 46–48 reference. Record current position and work separately. No fit to late targets. This is an instantaneous field proxy and does not measure the exact velocity of the time-discrete integrator.
+
+The first interpolation preflight failed its residual check. Recomputing the cell from the converged point moved some stencils across a grid face. Use the same original seed cells as the tracker, with the same tolerances. The first late case became visible while diagnosing this issue. The rule did not change, but treat this entire comparison as exploratory.

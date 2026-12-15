@@ -1,0 +1,13 @@
+grid,arm,case,first_join,first_shift,first_episode_span,first_loop_return,joined_episodes,observed_joined_span,sampled_joined_time,sampled_time_change,first_two_unit_episode,first_two_unit_shift,final_state
+primary,unforced,P1a,139.2,0.0,22.0,161.4,1,22.0,22.2,0.0,139.2,0.0,1
+primary,near pulse at 112,P1a_112n,137.4,-1.8,31.6,169.2,1,31.6,31.8,9.6,137.4,-1.8,1
+primary,far pulse at 112,P1a_112f,138.4,-0.8,27.0,165.6,1,27.0,27.2,5.0,138.4,-0.8,1
+finer,unforced,P1ar,142.0,0.0,2.0,144.2,1,2.0,2.2,0.0,142.0,0.0,1
+finer,near pulse at 112,P1ar_112n,138.8,-3.2,21.4,160.4,1,21.4,21.6,19.4,138.8,-3.2,1
+finer,far pulse at 112,P1ar_112f,140.2,-1.8,16.2,156.6,1,16.2,16.4,14.2,140.2,-1.8,1
+primary,unforced,P2a,134.8,0.0,33.0,168.0,1,33.0,33.2,0.0,134.8,0.0,1
+primary,near pulse at 112,P2a_112n,127.8,-7.0,3.4,131.4,2,42.2,42.6,9.4,127.8,-7.0,1
+primary,far pulse at 112,P2a_112f,130.6,-4.2,39.6,170.4,1,39.6,39.8,6.6,130.6,-4.2,1
+finer,unforced,P2ar,138.8,0.0,19.0,158.0,1,19.0,19.2,0.0,138.8,0.0,1
+finer,near pulse at 112,P2ar_112n,128.4,-10.4,1.8,130.4,2,30.4,30.8,11.6,136.2,-2.6,1
+finer,far pulse at 112,P2ar_112f,131.4,-7.4,1.6,133.2,2,24.6,25.0,5.8,138.0,-0.8,1

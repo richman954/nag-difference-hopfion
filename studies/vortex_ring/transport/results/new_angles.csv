@@ -1,0 +1,14 @@
+model,features,Brier,hits,n
+frequency,,0.265625,4,8
+B,gap+invgap+curvature+radius+axial+lateral+speed+closing+projection,0.0848325074,8,8
+gap,gap,0.1709289914,5,8
+gap_closing,gap+closing,0.1567156315,6,8
+lab35_net,gap+invgap+curvature+radius+axial+lateral+speed+closing+projection+lab35_net,0.1123092238,7,8
+rel35_net,gap+invgap+curvature+radius+axial+lateral+speed+closing+projection+rel35_net,0.1014889782,7,8
+rel35_in,gap+invgap+curvature+radius+axial+lateral+speed+closing+projection+rel35_in,0.0974989839,8,8
+rel35_out,gap+invgap+curvature+radius+axial+lateral+speed+closing+projection+rel35_out,0.0828179109,8,8
+rel35_both,gap+invgap+curvature+radius+axial+lateral+speed+closing+projection+rel35_in+rel35_out,0.0993921132,7,8
+lab35_both,gap+invgap+curvature+radius+axial+lateral+speed+closing+projection+lab35_in+lab35_out,0.0924168252,7,8
+angular35,gap+invgap+curvature+radius+axial+lateral+speed+closing+projection+angular35,0.1059311375,7,8
+rel_all_net,gap+invgap+curvature+radius+axial+lateral+speed+closing+projection+rel15_net+rel25_net+rel35_net+rel45_net,0.1004333047,7,8
+compact,gap+curvature+logJ,0.1347284834,7,8

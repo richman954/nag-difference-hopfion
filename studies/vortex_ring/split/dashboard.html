@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vortex ring · Where the deficit remains</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#183044;background:#f4f7f6;font:15px/1.45 system-ui,-apple-system,sans-serif}main{max-width:1120px;padding:26px 26px 38px;margin:auto}header{display:flex;align-items:flex-start;justify-content:space-between;gap:18px}h1{font:700 clamp(27px,4vw,42px)/1.17 Georgia,serif;letter-spacing:-1px;margin:6px 0 9px}h2{font-size:17px;line-height:1.2;margin:0 0 10px}p{margin:0 0 12px}small,.note{color:#516477;font-size:13px}.tag{font-size:11px;font-weight:750;color:#00685d;letter-spacing:1.6px;text-transform:uppercase}header>div:last-child{padding-top:6px;text-align:right;white-space:nowrap}nav{display:grid;grid-template-columns:1fr 1.4fr 1.5fr 1.15fr;gap:16px;padding:17px 0 18px}label{font-size:12px;font-weight:680;color:#355168}select{margin:5px 0 0;background:white;font:600 14px system-ui;color:#183044;width:100%;border:1px solid #bdcdd2;border-radius:6px;padding:11px 7px}
+section,.cards{display:grid;gap:14px;grid-template-columns:1fr 1fr 1fr}article{border:1px solid #d5dfe1;border-radius:10px;background:white;min-width:0;padding:17px 20px}article>small{display:block}.number{font-size:30px;font-weight:650;letter-spacing:-.8px;font-variant-numeric:tabular-nums}section{grid-template-columns: .88fr 1.4fr;margin-top:14px}svg{display:block;width:100%;margin:4px auto}#ring{max-width:335px}svg text{font:12px system-ui;fill:#456073}svg .lab{font-size:11px;font-weight:650;fill:#1c3749}#key{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-size:12px}#key i{display:inline-block;height:9px;width:9px;border-radius:50%;margin-right:5px}.bar{display:flex;align-items:center;gap:12px}input{accent-color:#007566;flex:1;min-width:70px}
+button{cursor:pointer;border:1px solid #b5c7c8;border-radius:6px;padding:7px 10px;color:#15534b;font-weight:600;background:#eff8f6}#map{height:auto;width:100%;display:block}#msg{border-radius:6px;padding:12px 15px;background:#e8f2f0;min-height:60px;font-size:14px;margin:13px 0 0}#table{margin-top:14px}
+table{border-collapse:collapse;text-align:right;width:100%;font-size:14px;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid #e1e9ec;padding:8px}td:first-child,th:first-child{text-align:left}th{color:#456073;font-size:12px}tr.focus td{background:#edf6f4;font-weight:650}footer{margin-top:20px}.more{color:#b9471c}.less{color:#007566}.bold{font-weight:670}svg .big{font:650 24px system-ui;fill:#183044}
+@media(max-width:760px){main{padding:18px 12px}nav,section{grid-template-columns:1fr}nav{gap:6px}.cards{grid-template-columns:repeat(3,1fr);gap:6px}.cards article{padding:10px 7px}.number{font-size:clamp(15px,4.5vw,24px)}.cards small{font-size:11px}.cards .tag{font-size:9px;letter-spacing:.3px}header>div:last-child{display:none}article{padding:14px}td,th{padding:6px 3px;font-size:11px}.note{font-size:12px}}
+</style><main>
+<header><div><div class="tag">Synthetic vortex ring &nbsp; / &nbsp; Spatial recovery</div><h1>Where does the deficit remain?</h1><p>Compare two-site transport with a single weak site, a distant site or an undisturbed ring.</p></div><div class="note">Gross–Pitaevskii model<br>Dimensionless units</div></header>
+<nav><label>Starting angle<select id="angle"><option value="63">−63°</option><option value="59">−59°</option></select></label>
+<label>Grid spacing and time step<select id="grid"><option value="12">0.4167 · Δt 0.0667</option><option value="11">0.4545 · Δt 0.1</option><option value="10">0.5000 · Δt 0.1</option></select></label>
+<label>Compare split transport with<select id="ref"><option value="U">Undisturbed ring</option><option value="W">Weakest site only</option><option value="A">Distant, healthier site</option></select></label>
+<label>Comparison window<select id="stop"><option value="20">60–80 · primary</option><option value="40" id="long">60–100 · follow-up</option></select></label></nav>
+<div class="cards"><article><div class="tag">Delayed deficit</div><div id="total" class="number"></div><small>Relative change over <span class="scope">60–80</span></small></article><article><div class="tag">Two target arcs</div><div id="target" class="number"></div><small>Contribution to whole-ring change</small></article><article><div class="tag">Other 180 labels</div><div id="other" class="number"></div><small>Contribution to whole-ring change</small></article></div>
+<section><article><h2>Local change in deficit</h2>
+<small>At the selected time, compared label by label</small><svg id="ring" viewBox="0 0 330 310" role="img" aria-label="Local differences around the ring"></svg>
+<div id="key"><span><i style="background:#007769"></i>Less loss</span><span><i style="background:#d8e2e5"></i>No change</span><span><i style="background:#c04c1c"></i>More loss</span></div>
+<p class="note" style="margin:10px 0 0">The 240 geometric labels are equally spaced here. The outer arcs mark the three possible targets. Intensity saturates at ±0.025 log units.</p></article>
+<article><h2>Accumulated difference since time 60</h2><small>Split minus comparison · below zero favors splitting</small>
+<svg id="curve" viewBox="0 0 570 246" role="img" aria-label="Cumulative whole-ring change by time"></svg>
+<div class="bar"><button id="back" aria-label="Previous time">−1</button><input type="range" id="time" min="60" max="80" value="65" step="1" aria-label="Selected simulation time"><button id="next" aria-label="Next time">+1</button><b id="now"></b></div>
+<div id="msg" aria-live="polite"></div>
+<p class="note" style="margin:10px 0 0">Use the slider to separate a momentary change from everything accumulated so far. The three summary figures above cover <span class="scope">60–80</span>.</p></article></section>
+<article id="table"><h2>All four conditions</h2><p class="note">Each driven branch received 1.26936 energy units in nine pulses. Lower values mean less integrated positive shortfall in log J.</p>
+<table><thead><tr><th>Placement</th><th>60–68</th><th>68–80</th><th>60–80</th><th id="extra">76–80</th></tr></thead><tbody id="body"></tbody></table></article>
+<footer class="note"><p><b>How to read this view.</b> Each label has its own reference, the mean log J at 46–48. At each integer time we count only positive shortfalls below that reference. The chart integrates the ring average by trapezoids. Both contribution figures use the whole comparison ring as their denominator. They sum to the total difference, up to rounding.</p>
+<p><b>Scope.</b> Two initial fields repeated on three meshes. The adjacent sites each span 30 labels. The 60–100 follow-up is available only on the finest grid. The dot in the table marks the comparison branch. A finite record cannot establish that the field has settled or predict eventual reconnection. No magnetic system was measured.</p></footer>
+</main><script>
+const all=__STUDY__;
+const $=id=>document.getElementById(id), names={W:'Weakest only',S:'Split across two',A:'Distant site',U:'Undisturbed'};
+const pct=x=>(x>0?'+':'')+(100*x).toFixed(2)+'%', num=x=>(x>0?'+':'')+x.toFixed(5), col=x=>x>0?'#b9471c':x<0?'#007566':'#516477';
+const sum=a=>a.reduce((s,v)=>s+v,0), ix=(j,k)=>(j+240-k)%240<30;
+function cum(a){let z=[0];for(let i=1;i<a.length;i++)z.push(z[i-1]+(a[i]+a[i-1])/2);return z}
+function arc(a,b,r){const pt=v=>[165+r*Math.sin(2*Math.PI*v/240),155-r*Math.cos(2*Math.PI*v/240)];return 'M'+pt(a)+' A'+r+' '+r+' 0 0 1 '+pt(b)}
+function render(){
+ let code='B'+$('grid').value+$('angle').value;if(!all[code])return;
+ let {sites,fields}=all[code],ref=$('ref').value;
+ $('long').disabled=fields.U.length<41;
+ if($('long').disabled)$('stop').value='20';
+ let n=+$('stop').value;$('time').max=60+n;
+ let j=+$('time').value-60;
+ document.querySelectorAll('.scope').forEach(v=>v.textContent='60–'+(60+n));
+ let curves={},d=[],p=[];
+ for(const k of Object.keys(fields)){curves[k]=cum(fields[k].map(a=>sum(a)/240e9))}
+ for(let i=0;i<=n;i++){let z=fields.S[i].map((a,n)=>(a-fields[ref][i][n])/1e9);
+ d.push(z);p.push(sum(z.map((v,n)=>ix(n,sites[0])||ix(n,sites[1])?v:0))/240)}
+ const y=cum(d.map(a=>sum(a)/240)),u=curves[ref][n],joint=cum(p)[n];
+ for(const [id,a] of [['total',y[n]],['target',joint],['other',y[n]-joint]]){$(id).textContent=pct(a/u);$(id).style.color=col(a)}
+ let ar='';d[j].forEach((v,n)=>{const x=Math.min(1,Math.abs(v)/.025),c=v>0?[192,76,28]:[0,119,105],rgb=[228,236,237].map((a,k)=>Math.round(a+(c[k]-a)*x));
+ ar+='<path d="'+arc(n-.55,n+.55,99)+'" stroke="rgb('+rgb+')" fill="none" stroke-width="37"><title>Label '+n+' • '+num(v)+'</title></path>'});
+ for(let k=0;k<3;k++){let n=sites[k],t=(n+14.5)*2*Math.PI/240;
+ ar+='<path d="'+arc(n,n+29,125)+'" stroke="#344f65" stroke-width="3" fill="none"/><text class="lab" x="'+(165+140*Math.sin(t))+'" y="'+(159-140*Math.cos(t))+'" text-anchor="middle">'+['Weak','Next','Far'][k]+'</text>'}
+ $('ring').innerHTML=ar+'<text x="165" y="130" text-anchor="middle">Time '+(j+60)+'</text><text x="165" y="163" class="big" text-anchor="middle">'+num(sum(d[j])/240)+'</text><text x="165" y="187" text-anchor="middle">ring mean change</text>';
+ const mx=Math.max(...y.map(Math.abs),1e-6)*1.05, X=i=>65+484*i/n,Y=v=>112-91*v/mx;
+ let q='';
+ for(let v of [-mx,-mx/2,0,mx/2,mx])q+='<path d="M65 '+Y(v)+'H549" stroke="'+(v===0?'#889cab':'#dfe7ea')+'"/><text x="57" y="'+(Y(v)+4)+'" text-anchor="end">'+v.toFixed(4)+'</text>';
+ for(let i=0;i<=n;i+=n/5)q+='<text x="'+X(i)+'" y="228" text-anchor="middle">'+(60+i)+'</text>';
+ if(n===40)q+='<path d="M'+X(20)+' 10V208" stroke="#8c5422" stroke-dasharray="4,4"/><text x="'+(X(20)+5)+'" y="12">t = 80</text>';
+ q+='<polyline points="'+y.map((v,i)=>X(i)+','+Y(v)).join(' ')+'" fill="none" stroke="#183e58" stroke-width="3" stroke-linejoin="round"/><path d="M'+X(j)+' 14V208" stroke="#697f8d" stroke-dasharray="3,4"/><circle cx="'+X(j)+'" cy="'+Y(y[j])+'" r="6" fill="'+col(y[j])+'" stroke="#fff" stroke-width="2"/>';
+ $('curve').innerHTML=q;$('now').textContent='t = '+(60+j);
+ $('back').disabled=j===0;$('next').disabled=j===n;
+ const more=sum(d[j].map(v=>Math.max(v,0)))/240,less=sum(d[j].map(v=>Math.max(-v,0)))/240;
+ $('msg').innerHTML='At time <b>'+(j+60)+'</b>, additional loss contributes <span class="more bold">'+num(more)+'</span> and avoided loss contributes <span class="less bold">'+num(-less)+'</span> to the ring mean. Accumulated change since 60 is <b>'+num(y[j])+'</b>.';
+ $('extra').textContent=(n===40?'60–100':'76–80');$('body').innerHTML=['U','W','S','A'].map(k=>{const a=curves[k];return '<tr class="'+(k=='S'?'focus':'')+'"><td>'+names[k]+(k==ref?' •':'')+'</td>'+[a[8],a[20]-a[8],a[20],(n===40?a[40]:a[20]-a[16])].map(v=>'<td>'+v.toFixed(5)+'</td>').join('')+'</tr>'}).join('');
+}
+for(let id of ['time','angle','grid','ref','stop'])$(id).oninput=render;
+$('next').onclick=()=>{$('time').stepUp();render()};$('back').onclick=()=>{$('time').stepDown();render()};
+const initial=all.B1263?'B1263':Object.keys(all)[0];$('grid').value=initial.substring(1,3);$('angle').value=initial.substring(3);render()
+</script></html>

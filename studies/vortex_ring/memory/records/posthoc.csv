@@ -1,0 +1,17 @@
+case,rule,predicted,observed,error,hit
+1p,fixed 225,225,190,35,0
+1p,earlier angle lookup,180,190,10,1
+1m,fixed 225,225,191,34,0
+1m,earlier angle lookup,180,191,11,1
+2p,fixed 225,225,219,6,1
+2p,earlier angle lookup,180,219,39,0
+2m,fixed 225,225,218,7,1
+2m,earlier angle lookup,180,218,38,0
+3p,fixed 225,225,219,6,1
+3p,earlier angle lookup,223,219,4,1
+3m,fixed 225,225,219,6,1
+3m,earlier angle lookup,223,219,4,1
+4p,fixed 225,225,224,1,1
+4p,earlier angle lookup,223,224,1,1
+4m,fixed 225,225,225,0,1
+4m,earlier angle lookup,223,225,2,1

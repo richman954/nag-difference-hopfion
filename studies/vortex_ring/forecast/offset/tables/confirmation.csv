@@ -1,0 +1,5 @@
+code,verdict,strict_verdict,intact_prefix,first_join_sample,duration,prior_gap,prior_wall,transferred_fraction,min_time,mean_rebound,end_min_rebound
+X3U,first_gap,first_gap,111,94.4,45.6,0.054495284461959864,11.244034621423793,0.9822706986836023,,,
+X3P,first_gap,first_gap,111,94.4,45.6,0.08499115353578493,11.246431832334054,0.9840699927303161,,,
+X5U,no_gap,no_gap,340,,,,,,88.4,1.6620993333186629,1.8821961356096661
+X5P,no_gap,no_gap,340,,,,,,88.8,1.664826193988973,1.8904991247147942
