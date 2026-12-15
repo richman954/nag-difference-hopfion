@@ -48,3 +48,7 @@ The scoring and grid-sampling controls replay on the publisher data. A two-stage
 ## Checkpoint 11 — Forecast the effect of intervention
 
 The [control study](studies/vortex_ring/control/README.md) preserved forecasts before pulse trials, with two development and four held-out backgrounds. At 80 all four shared pulses helped. At 112 both placements advanced the first join for all four primary test backgrounds. A finer-grid repeat changed five early delays into intact rebounds. Vary flight distance and the time of encounter independently before interpreting the apparent timing boundary.
+
+## Checkpoint 12 — Separate first join, residence and return
+
+The [clock comparison](studies/vortex_ring/clock_state/README.md) and [interval audit](studies/vortex_ring/persistence/README.md) show that a short first join can precede a longer second join. All six new preparation pairs passed the ten tolerances on both meshes. Four primary paths from two backgrounds showed a late loop return. Both grids have the same reflecting walls, so a boundary sensitivity test remains necessary.

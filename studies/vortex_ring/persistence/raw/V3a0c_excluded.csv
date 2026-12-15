@@ -1,0 +1,2 @@
+reason,t,nloops,cycles,nopen,wopen,bad,ambiguous,agree,edges,gap,wall,length,open_length
+Expected one regular open line and one closed ring,104.0,0,0,1,1,0,0,1,0,,,,138.76365904418049

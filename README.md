@@ -106,3 +106,5 @@ The [vortex memory pilot](studies/vortex_ring/memory/README.md) separates the in
 The [field and transport experiments](studies/vortex_ring/transport_and_memory.md) relocate the encounter, hold out new angles and compare the same radial current in two frames. Equal-energy pulses changed the time of first reconnection. The synthetic studies do not identify a universal recovery threshold.
 
 The [delayed-reconnection experiment](studies/vortex_ring/control/README.md) compares fixed and recentered interventions. The full model improved probability loss but missed every harmful primary test pulse. See the [interactive response map](studies/vortex_ring/control/atlas.html) for individual cases.
+
+The [clock experiment](studies/vortex_ring/clock_state/README.md) and [connectivity follow-up](studies/vortex_ring/persistence/README.md) distinguish a first join from total time joined and later loop return. All four newly joined paths remained joined at time 180 and separated again by 220 on both grids. They represent two backgrounds.

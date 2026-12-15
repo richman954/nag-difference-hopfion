@@ -104,3 +104,7 @@ Each directory has its own replay. These are related investigations with overlap
 The [completed comparison](transport_and_memory.md) includes the [field and history study](field_memory/README.md), [transport study](transport/README.md) and their individual replays. Keep forecasts of natural reconnection separate from the effect of intervening.
 
 See [When does a pulse stop helping?](control/README.md) for the controlled timing comparison, [case table](control/results/cases.csv), [interactive response map](control/atlas.html) and pre-intervention forecasts.
+
+## How long did the joined state last?
+
+The [clock experiment](clock_state/README.md) tested 80 interventions against 19 controls. The [following study](persistence/README.md) counted each connectivity interval and extended the observation window in six new matched pairs on two grids. Download the [interactive explorer](persistence/results/Persistence_explorer.html) to rotate measured curves and inspect the timing of individual returns.
