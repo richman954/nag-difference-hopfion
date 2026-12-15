@@ -87,3 +87,14 @@ sh replay.sh
 The replay works in a temporary directory. It refits from archived features, checks locked forecasts, rereads topology traces, reconstructs concurrent weakening and compares every new analysis CSV and both plots byte for byte. Differences in numerical libraries, rendering or fonts can change bytes. The [optional solver rebuild](rebuild.md) starts the new fields from initial conditions and requires a C++17 compiler with OpenMP. The original computations ran in stages. The combined rebuild script is supplied for independent use.
 
 The raw directory contains measured centerlines and J histories, extracted current tensors, phase and energy records, local follow-up and connectivity traces. It omits the full field checkpoints. The code uses a centered seven-point Laplacian with reflecting boundaries and symmetric splitting, mesh 0.5 and time step 0.1. Each starting angle defines a deterministic field in one common family. These are numerical case studies.
+
+## Follow-up studies
+
+| Study | What the comparison established |
+| --- | --- |
+| [Split vs concentrated](split/README.md) | At both angles on the finest mesh, splitting beat concentration over 60–80 and lost that advantage over 80–100. The control had less cumulative loss over 60–100. |
+| [Dose and placement](dose/README.md) | Splitting also failed to beat half a dose at the original site over 60–100 at either angle. None of the eight driven fine-grid responses met the stability criterion. |
+| [Forecast and fixed-angle contrasts](forecast/README.md) | A prior two-angle lookup found all eight primary locations. Transverse shifts changed the connectivity outcome at each of two fixed angles. One shifted ring joined before the scoring window, so its location was censored. |
+| [History and hidden phase](memory/README.md) | Four geometries with two phase preparations each. The initially weak arc missed all eight late minima. A fixed location matched the six hits of the nearest arc. |
+
+Each directory has its own replay. These are related investigations with overlapping starting configurations. Counts should not be pooled. The [next experiment](memory/next.md) is designed to change the encounter site physically and test whether earlier deformation improves prediction beyond an expanded snapshot.

@@ -100,3 +100,5 @@ python -m nagdiff.vortex_persistence
 ```
 
 The [whole-ring study](studies/vortex_ring/README.md) follows [seven intermediate experiments](studies/vortex_ring/history/README.md). It includes synthetic field code, measured distances, pre-cutoff forecasts, signed transport, outcome traces and an optional exact analysis replay. A distributed score improved slightly on a weakest-arc regression. A simple starting-angle rule already separated all five resolved test cases. Three additional cases remain unresolved.
+
+The [vortex memory pilot](studies/vortex_ring/memory/README.md) separates the initially weak arc from the projected encounter. The closest arc at time 48 located six of eight later minima. A constant guess did equally well. [See the next experiment](studies/vortex_ring/memory/next.md) for how to separate location bias, hidden field information and early history.
