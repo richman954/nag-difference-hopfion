@@ -78,6 +78,8 @@ python -m nagdiff.benchmark_controls > controls.json
 
 [Workbook extraction protocol](docs/raw_extraction_protocol.md)
 
+[Verify a change, retry a failed step and replay from a clean start](docs/verification_workflow.md)
+
 ## Second track: chain certificates
 
 A second track now adds finite-state chain-certificate utilities for antichain and hitting-probability checks, plus starter formalization files under `formal/`.
